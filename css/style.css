@@ -1,0 +1,32 @@
+:root {
+    --bg: #fff;
+    --text: #111;
+}
+
+[data-theme="dark"] {
+    --bg: #111;
+    --text: #fff;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 20px;
+    scroll-behavior: smooth;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.project {
+    margin-bottom: 20px;
+}
+
+button {
+    cursor: pointer;
+}
