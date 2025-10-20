@@ -12,19 +12,63 @@
         <button id="theme-toggle">🌙</button>
     </header>
 
-    <section id="about">
-        <h2>About Me</h2>
-        <p>Computer Science student from Houston, passionate about web development and game design.</p>
-    </section>
-
-    <section id="projects">
-        <h2>Projects</h2>
-        <div class="project">
-            <h3>To-Do List App</h3>
-            <p>A simple app to add, delete, and store tasks locally.</p>
-            <a href="#">View on GitHub</a>
+<section id="about">
+    <div class="about-container">
+        <img src="images/headshot.jpg" alt="Ruben Cebrian" class="headshot">
+        <div class="about-text">
+            <h2>About Me</h2>
+            <p>Computer Science student from Houston, passionate about web development and game design. I enjoy building small apps, games, and learning new programming tools every day.</p>
         </div>
-    </section>
+    </div>
+</section>
+
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="projects-container">
+                <div class="project-card">
+                    <img src="images/todo-screenshot.png" alt="To-Do List App Screenshot">
+                    <h3>To-Do List App</h3>
+                    <p>A simple app to add, delete, and store tasks locally. Built to practice DOM manipulation and localStorage persistence.</p>
+                    <div class="project-links">
+                        <a href="https://Rubenceb.github.io/todo-app/" target="_blank">Live Demo</a>
+                        <a href="https://github.com/Rubenceb/todo-app" target="_blank">Source Code</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="images/calc-screenshot.png" alt="Calculator App Screenshot">
+                    <h3>Calculator App</h3>
+                    <p>Built to practice DOM manipulation and JavaScript evaluation logic.</p>
+                    <div class="project-links">
+                        <a href="https://Rubenceb.github.io/calc-app/" target="_blank">Live Demo</a>
+                        <a href="https://github.com/Rubenceb/calc-app" target="_blank">Source Code</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+        <section id="games">
+            <h2>Games & Unreal Engine Projects</h2>
+            <div class="projects-container">
+            <!-- UE5 Project Card Here -->
+            </div>
+        </section>
+
+        <div class="project-card">
+            <img src="images/unreal-game-screenshot.png" alt="UE5 Game Screenshot">
+            <h3>Echoes of The Mind (work in progress)</h3>
+            <p>A 3D RPG game of my own creation that I work on In my spare time</p>
+            <div class="project-links">
+                <a href="https://github.com/Rubenceb/Echoes-Of-The-Mind" target="_blank">Source Code / Project Files</a>
+                <a href="https://drive.google.com/your-build" target="_blank">Download Demo</a>
+            </div>
+        </div>
+
+    <footer>
+        <p>&copy; 2025 Ruben Cebrian</p>
+    </footer>
 
     <script src="js/script.js"></script>
 </body>
